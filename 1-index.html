@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Industries Holding Company (CIHC) — Redesign Concept (Unsolicited)</title>
+<style>
+:root{--blue:#133a6b;--blue2:#6fa8dc;--ink:#0d1b2e;--bg:#f3f6fa;--card:#fff;--line:#d8e2ee}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:var(--bg);color:var(--ink);line-height:1.7}
+.notice{background:#fff7e0;border-bottom:2px solid #d8b545;padding:10px 18px;font-size:14px;text-align:center}
+header{position:sticky;top:0;background:var(--ink);color:#fff;z-index:10;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.bar{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;flex-wrap:wrap;gap:10px}
+.brand{font-size:20px;font-weight:700}.brand span{color:var(--blue2);display:block;font-size:12px;font-weight:400}
+nav a{color:#d7e3f2;text-decoration:none;margin:0 10px;font-size:15px}nav a:hover{color:var(--blue2)}
+.lang{background:var(--blue);color:#fff;border:0;padding:8px 16px;border-radius:20px;cursor:pointer;font-weight:700}
+.hero{background:linear-gradient(150deg,#0d1b2e,#1d4e8f);color:#fff;padding:90px 20px;text-align:center}
+.hero h1{font-size:clamp(26px,4.6vw,42px);margin-bottom:14px}
+.hero p{max-width:800px;margin:0 auto 26px;color:#c8d8ec;font-size:17px}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:13px 30px;border-radius:30px;text-decoration:none;font-weight:700;margin:4px}
+.btn.ghost{background:transparent;border:2px solid var(--blue2);color:#fff}
+.flag{width:200px;height:134px;margin:34px auto 0;border-radius:8px;overflow:hidden;position:relative;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.flag svg{display:block;width:100%;height:100%}
+.flag .wave{position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(0,0,0,.16) 0 14px,rgba(255,255,255,.14) 14px 28px,rgba(0,0,0,0) 28px 44px);background-size:200% 100%;animation:wave 3.2s linear infinite;mix-blend-mode:overlay}
+@keyframes wave{from{background-position:0 0}to{background-position:200% 0}}
+.flag .sway{position:absolute;inset:0;animation:sway 4.5s ease-in-out infinite;transform-origin:left center}
+@keyframes sway{0%,100%{transform:skewY(0deg) scaleX(1)}25%{transform:skewY(1.2deg) scaleX(.985)}75%{transform:skewY(-1.2deg) scaleX(.99)}}
+section{max-width:1150px;margin:auto;padding:64px 20px}
+h2{font-size:30px;margin-bottom:8px}.sub{color:#5a6b80;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 3px 10px rgba(13,27,46,.05)}
+.card h3{margin-bottom:8px;font-size:19px}
+.badge{display:inline-block;background:#e3eefb;color:var(--blue);font-size:12px;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;text-align:center}
+.stat b{font-size:36px;color:var(--blue);display:block}
+.strip{background:var(--ink);color:#fff}
+.strip .card{background:#152a44;border-color:#274d7c;color:#d7e3f2}
+footer{background:#081222;color:#8ba1bf;padding:40px 20px;text-align:center;font-size:14px}
+footer a{color:var(--blue2);text-decoration:none}
+[lang-ar]{display:none !important}
+body.ar [lang-ar]{display:revert !important}body.ar [lang-en]{display:none !important}
+body.ar{direction:rtl}
+</style>
+</head>
+<body>
+<div class="notice">
+<span lang-en>Unsolicited redesign concept — not affiliated with or endorsed by the Chemical Industries Holding Company (CIHC). Built by Aly Zopair as a capability demonstration.</span>
+<span lang-ar>نموذج إعادة تصميم غير رسمي (مبادرة شخصية) — غير تابع للشركة القابضة للصناعات الكيماوية ولا معتمد منها. أُعد بواسطة علي زوبير لعرض إمكانيات التطوير.</span>
+</div>
+<header><div class="bar">
+<div class="brand"><span lang-en>Chemical Industries Holding Co.</span><span lang-ar>القابضة للصناعات الكيماوية</span><span lang-en>القابضة للصناعات الكيماوية · CIHC</span><span lang-ar>Chemical Industries Holding Co. · CIHC</span></div>
+<nav>
+<a href="#about" lang-en>Group</a><a href="#about" lang-ar>المجموعة</a>
+<a href="#affiliates" lang-en>Affiliates</a><a href="#affiliates" lang-ar>الشركات التابعة</a>
+<a href="#projects" lang-en>Projects</a><a href="#projects" lang-ar>المشروعات</a>
+<a href="#invest" lang-en>Invest</a><a href="#invest" lang-ar>فرص استثمارية</a>
+<a href="#contact" lang-en>Contact</a><a href="#contact" lang-ar>اتصل بنا</a>
+</nav>
+<button class="lang" onclick="document.body.classList.toggle('ar')">ع / EN</button>
+</div></header>
+<div class="hero">
+<h1 lang-en>One group behind Egypt's chemical industries</h1>
+<h1 lang-ar>مجموعة واحدة تقف وراء الصناعات الكيماوية المصرية</h1>
+<p lang-en>The Chemical Industries Holding Company — a state-owned group under the Ministry of Public Enterprise Sector — unites affiliates producing fertilizers, chemicals, paper, plastics, cement and more, including KIMA, SEMADCO and Delta Fertilizers.</p>
+<p lang-ar>الشركة القابضة للصناعات الكيماوية — مجموعة مملوكة للدولة تابعة لوزارة قطاع الأعمال العام — تجمع شركات تعمل في الأسمدة والكيماويات والورق والبلاستيك والأسمنت وغيرها، ومنها كيما والنصر للأسمدة (سيمادكو) والدلتا للأسمدة.</p>
+<div class="flag"><div class="sway"><svg viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="26.7" fill="#ce1126"/><rect y="26.7" width="120" height="26.6" fill="#ffffff"/><rect y="53.3" width="120" height="26.7" fill="#000000"/><g fill="#c9a227"><path d="M60 30c-2.5-3.5-6.5-5.5-11-5.5 2.5 2.5 3.5 5 3.5 7.5-3.5-.5-7 .5-10 2.5 3.5 1.5 6.5 4 8 7 1.5-1.5 3-2.5 5-3v8c0 2-1 4-2.5 5.5h14c-1.5-1.5-2.5-3.5-2.5-5.5v-8c2 .5 3.5 1.5 5 3 1.5-3 4.5-5.5 8-7-3-2-6.5-3-10-2.5 0-2.5 1-5 3.5-7.5-4.5 0-8.5 2-11 5.5z"/></g></svg></div><div class="wave"></div></div>
+<a class="btn" href="#affiliates" lang-en>Our affiliates</a><a class="btn" href="#affiliates" lang-ar>شركاتنا التابعة</a>
+<a class="btn ghost" href="#invest" lang-en>Investment opportunities</a><a class="btn ghost" href="#invest" lang-ar>الفرص الاستثمارية</a>
+</div>
+<section id="about">
+<h2 lang-en>The group at a glance</h2><h2 lang-ar>المجموعة في سطور</h2>
+<p class="sub" lang-en>A flagship of the public enterprise sector, driving a comprehensive development plan across its companies.</p>
+<p class="sub" lang-ar>إحدى قلاع قطاع الأعمال العام، وتقود خطة تطوير شاملة لشركاتها.</p>
+<div class="stats">
+<div class="stat"><b>6+</b><span lang-en>Industrial sectors</span><span lang-ar>قطاعات صناعية</span></div>
+<div class="stat"><b>#125</b><span lang-en>Fortune Arabia 500 ranking</span><span lang-ar>في قائمة فورتشن العربية 500</span></div>
+<div class="stat"><b>100%</b><span lang-en>State-owned group</span><span lang-ar>مجموعة مملوكة للدولة</span></div>
+<div class="stat"><b>12</b><span lang-en>Affiliate companies</span><span lang-ar>شركة تابعة</span></div>
+</div>
+</section>
+<section id="affiliates">
+<h2 lang-en>Our affiliates</h2><h2 lang-ar>شركاتنا التابعة</h2>
+<p class="sub" lang-en>Each affiliate with its own page: products, financials, tenders and careers.</p>
+<p class="sub" lang-ar>لكل شركة تابعة صفحتها: المنتجات والقوائم المالية والمناقصات والوظائف.</p>
+<div class="grid">
+<div class="card"><span class="badge" lang-en>Fertilizers</span><span class="badge" lang-ar>أسمدة</span><h3>KIMA — Egyptian Chemical Industries</h3><p lang-en>Aswan. Urea, ammonia and ammonium nitrate, powered by the Aswan Dam since 1956.</p><p lang-ar>أسوان. يوريا وأمونيا ونترات أمونيوم، بطاقة السد العالي منذ 1956.</p></div>
+<div class="card"><span class="badge" lang-en>Fertilizers</span><span class="badge" lang-ar>أسمدة</span><h3 lang-en>SEMADCO — El Nasr Fertilizers &amp; Chemicals</h3><h3 lang-ar>النصر للأسمدة والصناعات الكيماوية (سيمادكو)</h3><p lang-en>Nitrogenous fertilizers and chemical products.</p><p lang-ar>أسمدة أزوتية ومنتجات كيماوية.</p></div>
+<div class="card"><span class="badge" lang-en>Fertilizers</span><span class="badge" lang-ar>أسمدة</span><h3 lang-en>Delta Fertilizers &amp; Chemicals</h3><h3 lang-ar>الدلتا للأسمدة والصناعات الكيماوية</h3><p lang-en>Fertilizer production serving the Delta and beyond.</p><p lang-ar>إنتاج الأسمدة لخدمة الدلتا وخارجها.</p></div>
+<div class="card"><span class="badge" lang-en>Group</span><span class="badge" lang-ar>المجموعة</span><h3 lang-en>More affiliates</h3><h3 lang-ar>شركات أخرى</h3><p lang-en>Paper, chemicals, plastics, cement and mining — each profiled with its products and disclosures.</p><p lang-ar>ورق وكيماويات وبلاستيك وأسمنت وتعدين — كل شركة بملفها ومنتجاتها وإفصاحاتها.</p></div>
+</div>
+</section>
+<section id="projects" class="strip">
+<h2 lang-en>Current projects</h2><h2 lang-ar>المشروعات الحالية</h2>
+<p class="sub" style="color:#8ba1bf" lang-en>Major expansions presented with milestones and status — including the new chlorine-granules plant backed by a shareholders agreement witnessed by the Prime Minister.</p>
+<p class="sub" style="color:#8ba1bf" lang-ar>توسعات كبرى معروضة بمراحل وحالة واضحة — ومنها مصنع حبيبات الكلور الجديد بعقد اتفاق مساهمين شهده رئيس الوزراء.</p>
+<div class="grid">
+<div class="card"><h3 lang-en>Chlorine granules plant</h3><h3 lang-ar>مصنع حبيبات الكلور</h3></div>
+<div class="card"><h3 lang-en>Comprehensive development plan</h3><h3 lang-ar>خطة التطوير الشاملة</h3></div>
+<div class="card"><h3 lang-en>Affiliate modernization</h3><h3 lang-ar>تحديث الشركات التابعة</h3></div>
+</div>
+</section>
+<section id="invest">
+<h2 lang-en>Investment opportunities</h2><h2 lang-ar>الفرص الاستثمارية</h2>
+<p class="sub" lang-en>A clear, bilingual gateway for partners and investors: opportunities, documents and direct contact with the group.</p>
+<p class="sub" lang-ar>بوابة واضحة ثنائية اللغة للشركاء والمستثمرين: الفرص والمستندات والتواصل المباشر مع المجموعة.</p>
+<div class="grid">
+<div class="card"><h3 lang-en>Opportunity pipeline</h3><h3 lang-ar>قائمة الفرص</h3></div>
+<div class="card"><h3 lang-en>Company profile</h3><h3 lang-ar>ملف تعريفي</h3></div>
+<div class="card"><h3 lang-en>Sustainability</h3><h3 lang-ar>الاستدامة</h3></div>
+</div>
+</section>
+<section id="contact">
+<h2 lang-en>Contact</h2><h2 lang-ar>اتصل بنا</h2>
+<div class="grid">
+<div class="card"><h3 lang-en>Head office</h3><h3 lang-ar>المقر الرئيسي</h3><p lang-en>Cairo, Arab Republic of Egypt — Tel: +20 2 2796 4597</p><p lang-ar>القاهرة، جمهورية مصر العربية — هاتف: 27964597 (02)</p></div>
+<div class="card"><h3>Email</h3><p>chairman@cihc-eg.com</p></div>
+</div>
+</section>
+<footer>
+<p><span lang-en>Unofficial concept demo by </span><span lang-ar>نموذج مفاهيمي غير رسمي أعده </span><a href="https://zopair.github.io/Zubair-Engineering-Lab/">Aly Zopair — Zubair Engineering Lab</a> · 2026</p>
+</footer>
+</body>
+</html>
